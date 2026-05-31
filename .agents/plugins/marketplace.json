@@ -1,0 +1,20 @@
+{
+  "name": "gpt-prompt-refiner",
+  "interface": {
+    "displayName": "GPT Prompt Refiner"
+  },
+  "plugins": [
+    {
+      "name": "gpt-prompt-refiner",
+      "source": {
+        "source": "local",
+        "path": "./plugins/gpt-prompt-refiner"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

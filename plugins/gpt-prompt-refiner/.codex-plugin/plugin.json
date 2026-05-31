@@ -1,0 +1,35 @@
+{
+  "name": "gpt-prompt-refiner",
+  "version": "0.1.0",
+  "description": "Refine rough prompts into clear GPT, Codex, agent, RAG, coding, consulting, research, and writing prompts.",
+  "author": {
+    "name": "Sergey"
+  },
+  "repository": "https://github.com/sergeyapozdnyakov/gpt-prompt-refiner",
+  "license": "MIT",
+  "keywords": [
+    "prompting",
+    "gpt",
+    "codex",
+    "rag",
+    "agents",
+    "consulting"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "GPT Prompt Refiner",
+    "shortDescription": "Refine prompts for GPT tasks",
+    "longDescription": "Improve rough prompts into precise GPT, ChatGPT, Codex, RAG, agentic workflow, coding, consulting, research, sales, writing, and data analysis prompts. Ask focused clarifying questions when the goal, context, audience, constraints, or output format is unclear.",
+    "developerName": "Sergey",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Use GPT Prompt Refiner to improve this prompt.",
+      "Use GPT Prompt Refiner to create a prompt.",
+      "Use GPT Prompt Refiner to clarify my request."
+    ],
+    "brandColor": "#10A37F"
+  }
+}

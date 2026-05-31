@@ -1,0 +1,6 @@
+interface:
+  display_name: "GPT Prompt Refiner"
+  short_description: "Refine prompts for GPT tasks"
+  default_prompt: "Use $gpt-prompt-refiner to improve this prompt before execution."
+policy:
+  allow_implicit_invocation: true
